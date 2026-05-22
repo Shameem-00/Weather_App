@@ -1,9 +1,9 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
-import 'package:weather_app/screens/weather_home_screen.dart';
-import 'package:weather_app/widgets/weather_card.dart';
-import 'package:weather_app/widgets/weather_day_tile.dart';
+import 'package:weather_app/features/home/presentation/screens/weather_home_screen.dart';
+import 'package:weather_app/features/next_screen/presentation/widget/weather_card.dart';
+import '../../../home/presentation/widgets/weather_day_tile.dart';
 
 class NextWeekScreen extends StatelessWidget {
   const NextWeekScreen({super.key});

@@ -1,8 +1,8 @@
 import 'package:http/http.dart' as http;
 
 
-import '../env/env.dart';
-import '../model/weather_model.dart';
+import '../../env/env.dart';
+import '../../model/weather_model.dart';
 
 class WeatherService {
 
@@ -22,15 +22,13 @@ class WeatherService {
     final response =
     await http.get(Uri.parse(url));
 
-    if (response.statusCode == 200) {
+    print("STATUS CODE: ${response.statusCode}");
+    print("BODY: ${response.body}");
 
-      return weatherModelFromJson(
-        response.body,
-      );
+    if (response.statusCode == 200) {
+      return weatherModelFromJson(response.body);
     }
 
-    throw Exception(
-      "Failed to load weather",
-    );
+    throw Exception(response.body);
   }
 }
