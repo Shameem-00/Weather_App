@@ -1,7 +1,7 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
-import 'package:weather_app/widgets/weather_detail_text.dart';
+import 'package:weather_app/features/next_screen/presentation/widget/weather_detail_text.dart';
 
 class WeatherCard extends StatelessWidget {
   const WeatherCard({super.key});

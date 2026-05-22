@@ -4,7 +4,7 @@ import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:provider/provider.dart';
 
 import 'provider/weather_app_provider.dart';
-import 'screens/weather_home_screen.dart';
+import 'features/home/presentation/screens/weather_home_screen.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();

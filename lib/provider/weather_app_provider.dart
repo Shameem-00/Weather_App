@@ -2,8 +2,9 @@ import 'package:bot_toast/bot_toast.dart';
 import 'package:flutter/material.dart';
 import 'package:geolocator/geolocator.dart';
 
+import '../core/service/weather_service.dart';
 import '../model/weather_model.dart';
-import '../service/weather_service.dart';
+
 
 class WeatherAppProvider extends ChangeNotifier {
   WeatherModel? weatherModel;
